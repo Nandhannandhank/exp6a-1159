@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Calculator</title>
+  <link rel="stylesheet" href="b.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Budget Calculator App</h1>
+    </header>
+
+    <section class="input-section">
+      <label for="amount">Enter Amount that you want to Manage</label>
+      <input type="number" id="amount" placeholder="e.g., 15000">
+    </section>
+
+    <section class="division-section">
+      <h2>How would you like to divide your money?</h2>
+      <div class="percentage-inputs">
+        <div class="input-group">
+          <label for="room-rent-perc">Room Rent(%)</label>
+          <input type="number" id="room-rent-perc" value="35">
+        </div>
+
+        <div class="input-group">
+          <label for="accessories-perc">Accessories(%)</label>
+          <input type="number" id="accessories-perc" value="15">
+        </div>
+
+        <div class="input-group">
+          <label for="emergency-perc">Emergency(%)</label>
+          <input type="number" id="emergency-perc" value="20">
+        </div>
+
+        <div class="input-group">
+          <label for="saving-perc">Saving(%)</label>
+          <input type="number" id="saving-perc" value="30">
+        </div>
+      </div>
+
+      <button id="evaluate-btn">Evaluate My Money</button>
+    </section>
+
+    <section class="results-section">
+      <div class="result-box room-rent">
+        <span class="label">Room Rent</span>
+        <span class="value" id="room-rent-result">Rs.0.00</span>
+      </div>
+
+      <div class="result-box accessories">
+        <span class="label">Accessories</span>
+        <span class="value" id="accessories-result">Rs.0.00</span>
+      </div>
+
+      <div class="result-box emergency">
+        <span class="label">Emergency</span>
+        <span class="value" id="emergency-result">Rs.0.00</span>
+      </div>
+
+      <div class="result-box saving">
+        <span class="label">Saving</span>
+        <span class="value" id="saving-result">Rs.0.00</span>
+      </div>
+    </section>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="c.js"></script>
+</body>
+</html>
